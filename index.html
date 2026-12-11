@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tabungan Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>🐷 Tabungan Mahasiswa</h1>
+    <p class="sub">Simpan ETH dengan aman di blockchain.</p>
+    <button id="rabby">Hubungkan Rabby Wallet</button>
+    <p id="akun">Belum terhubung</p>
+
+    <div class="saldo">
+      <span>Saldo Tabungan Anda</span>
+      <b id="saldo">0</b>
+      <span>ETH</span>
+    </div>
+
+    <input id="jumlah" placeholder="Jumlah ETH, contoh 0.001">
+    <div class="aksi">
+      <button id="setor" disabled>⬇️ Setor</button>
+      <button id="tarik" disabled>⬆️ Tarik</button>
+    </div>
+
+    <div id="pesan">Silakan hubungkan Rabby Wallet terlebih dahulu.</div>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.4/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
